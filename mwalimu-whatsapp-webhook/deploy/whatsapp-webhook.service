@@ -1,0 +1,22 @@
+[Unit]
+Description=Mwalimu Scheme WhatsApp Webhook
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=whatsapp
+Group=whatsapp
+WorkingDirectory=/opt/mwalimu-whatsapp
+EnvironmentFile=/etc/mwalimu-whatsapp.env
+ExecStart=/usr/bin/java -jar /opt/mwalimu-whatsapp/mwalimu-whatsapp-webhook-1.0.0.jar
+SuccessExitStatus=143
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/var/log/mwalimu-whatsapp
+
+[Install]
+WantedBy=multi-user.target
