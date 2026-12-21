@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a3940a2e-0c46-4fac-8333-fdc774697303" name="Changes" comment="Add whatsapp integration   intstructions" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="23" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "keneth217"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/keneth217/Novastack-whatsapp-integration.git",
+    "accountId": "48e4ff1e-8e75-4e13-ab02-1d50b95dfdb2"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1528300360845287" />
+      <entry key="MS500" value="1.7037044511219261" />
+      <entry key="S2" value="2.272361661962509" />
+      <entry key="S5" value="2.8105402303257314" />
+      <entry key="S10" value="3.7398958706008907" />
+      <entry key="S30" value="5.7875898543979964" />
+      <entry key="S60" value="6.785916413112172" />
+      <entry key="M2" value="7.834899103039674" />
+      <entry key="M5" value="9.973139403344186" />
+      <entry key="M10" value="11.768355976983823" />
+      <entry key="M15" value="12.793607317974642" />
+      <entry key="M30" value="14.352214996750476" />
+      <entry key="H1" value="15.485119432960573" />
+      <entry key="H2" value="16.185289628059532" />
+      <entry key="H4" value="16.57691430069837" />
+      <entry key="D1" value="16.927168894104568" />
+      <entry key="W1" value="16.989537007953068" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0926620166966696" />
+      <entry key="MS500" value="1.6868463940535527" />
+      <entry key="S2" value="2.266949180742405" />
+      <entry key="S5" value="2.8078974532766843" />
+      <entry key="S10" value="3.738131812830927" />
+      <entry key="S30" value="5.786673513128478" />
+      <entry key="S60" value="6.7853754502565975" />
+      <entry key="M2" value="7.834571083621951" />
+      <entry key="M5" value="9.972949205576192" />
+      <entry key="M10" value="11.768229492506686" />
+      <entry key="M15" value="12.793507723896239" />
+      <entry key="M30" value="14.352151484290356" />
+      <entry key="H1" value="15.485082117656114" />
+      <entry key="H2" value="16.185269166893804" />
+      <entry key="H4" value="16.576903554262596" />
+      <entry key="D1" value="16.927167025121197" />
+      <entry key="W1" value="16.989536738960155" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NmeC6L4bjI6P5yoJXL4p54SsY0" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.MwalimuWhatsAppApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/keneth/workspace/Full Stack/Whatsapp",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a3940a2e-0c46-4fac-8333-fdc774697303" name="Changes" comment="" />
+      <created>1797856539447</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797856539447</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="whatsap integration setup" />
+    <MESSAGE value="Integrations and file setup" />
+    <MESSAGE value="Add whatsapp integration   intstructions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add whatsapp integration   intstructions" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
